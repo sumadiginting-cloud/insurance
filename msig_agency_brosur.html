@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kompensasi Pemilik Bisnis Franchise Agency MSIG Life Indonesia 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold:#D4A017; --gold-light:#F5D06A;
+    --navy:#0A1628; --red:#C0392B;
+    --teal:#1ABC9C; --sky:#2980B9;
+    --bg:#EDE9E0; --card:#E2DECE; --card2:#D8D4CA;
+    --text:#1A1A2E;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Nunito',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;}
+
+  /* HERO */
+  .hero{background:linear-gradient(135deg,#0A1628 0%,#1a2d5a 50%,#0d1f3c 100%);color:white;text-align:center;padding:70px 20px 80px;position:relative;overflow:hidden;}
+  .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(212,160,23,0.15) 0%,transparent 60%),radial-gradient(ellipse at 70% 30%,rgba(26,188,156,0.1) 0%,transparent 50%);}
+  .hero-badge{display:inline-block;background:linear-gradient(90deg,var(--gold),var(--gold-light),var(--gold));color:var(--navy);font-weight:800;font-size:0.75rem;letter-spacing:3px;text-transform:uppercase;padding:7px 22px;border-radius:30px;margin-bottom:20px;animation:pulse 2.5s ease-in-out infinite;}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(212,160,23,0.4)}50%{box-shadow:0 0 20px 6px rgba(212,160,23,0.3)}}
+  .hero h1{font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,3rem);font-weight:900;line-height:1.2;margin-bottom:12px;position:relative;}
+  .hero h1 span{color:var(--gold-light);}
+  .hero-sub{font-size:1.05rem;color:rgba(255,255,255,0.75);max-width:600px;margin:0 auto 30px;}
+  .hero-pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;position:relative;}
+  .hero-pill{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.25);color:white;border-radius:20px;padding:6px 16px;font-size:0.85rem;font-weight:600;}
+  .hero-logo{margin-top:28px;position:relative;font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;color:var(--gold-light);letter-spacing:2px;}
+
+  /* SECTIONS */
+  .section-title{font-family:'Playfair Display',serif;font-size:clamp(1.4rem,3.5vw,2rem);font-weight:900;text-align:center;margin-bottom:8px;color:var(--navy);}
+  .section-title span{color:var(--red);}
+  .section-sub{text-align:center;color:#555;margin-bottom:36px;font-size:0.95rem;}
+  .divider{display:flex;align-items:center;gap:12px;margin-bottom:36px;}
+  .divider::before,.divider::after{content:'';flex:1;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+  .divider-icon{font-size:1.5rem;}
+
+  /* CAREER */
+  .career-bg{background:linear-gradient(135deg,#0A1628 0%,#1a2d5a 100%);padding:60px 20px;}
+  .career-bg .section-title{color:white;}
+  .career-bg .section-sub{color:rgba(255,255,255,0.6);}
+  .ladder{display:flex;flex-direction:column;align-items:center;max-width:720px;margin:0 auto;}
+  .ladder-connector{width:3px;height:32px;background:linear-gradient(to bottom,var(--gold),transparent);}
+  .level-card{width:100%;border-radius:16px;padding:24px 28px;display:flex;align-items:center;gap:20px;position:relative;overflow:hidden;}
+  .level-fc  {background:linear-gradient(135deg,#2c3e50,#34495e);border:2px solid #7f8c8d;}
+  .level-bp1 {background:linear-gradient(135deg,#1e5631,#27ae60);border:2px solid #2ecc71;}
+  .level-bp2 {background:linear-gradient(135deg,#006994,#2980b9);border:2px solid #3498db;}
+  .level-bp3 {background:linear-gradient(135deg,#7d1220,#c0392b);border:2px solid var(--gold);}
+  .level-icon-wrap{position:relative;flex-shrink:0;width:70px;height:70px;display:flex;align-items:center;justify-content:center;}
+  .level-icon{font-size:2.6rem;filter:drop-shadow(0 4px 8px rgba(0,0,0,0.4));}
+  .level-stars{position:absolute;top:-4px;left:50%;transform:translateX(-50%);font-size:0.65rem;letter-spacing:1px;color:var(--gold-light);white-space:nowrap;font-weight:800;}
+  .level-info{flex:1;color:white;}
+  .level-info h3{font-size:1.2rem;font-weight:800;margin-bottom:4px;}
+  .level-info .level-tag{display:inline-block;background:rgba(255,255,255,0.15);border-radius:8px;padding:2px 10px;font-size:0.75rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px;}
+  .level-info ul{list-style:none;font-size:0.85rem;color:rgba(255,255,255,0.85);}
+  .level-info ul li{margin-bottom:4px;padding-left:18px;position:relative;}
+  .level-info ul li::before{content:'▸';position:absolute;left:0;color:var(--gold-light);}
+  .level-badge{flex-shrink:0;text-align:center;}
+  .level-badge .badge-val{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:900;color:var(--gold-light);}
+  .level-badge .badge-label{font-size:0.65rem;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:1px;}
+  .arrow-up{font-size:1.3rem;color:var(--gold);text-align:center;line-height:1;margin:2px 0;}
+
+  /* COMP CARDS */
+  .comp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px;}
+  .comp-card{border-radius:16px;padding:22px 20px;position:relative;overflow:hidden;transition:transform 0.3s,box-shadow 0.3s;}
+  .comp-card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,0.13);}
+  .comp-card.personal{background:linear-gradient(135deg,#fdf5e0,#f8edcc);border:2px solid #c8960c;}
+  .comp-card.leader  {background:linear-gradient(135deg,#ddeeff,#cce0f5);border:2px solid var(--sky);}
+  .comp-card-icon{font-size:2rem;margin-bottom:10px;}
+  .comp-card h4{font-weight:800;font-size:0.95rem;margin-bottom:6px;color:var(--navy);}
+  .comp-card p{font-size:0.82rem;color:#333;line-height:1.6;}
+  .comp-badge{position:absolute;top:14px;right:14px;font-size:0.65rem;font-weight:800;text-transform:uppercase;letter-spacing:1px;padding:3px 9px;border-radius:20px;}
+  .p-badge{background:#fce5a0;color:#7d5a00;}
+  .l-badge{background:#b8d8f8;color:#003d7a;}
+
+  /* TABLES */
+  .table-wrap{overflow-x:auto;margin:20px 0;}
+  table{width:100%;border-collapse:collapse;font-size:0.88rem;}
+  th{background:var(--navy);color:white;padding:12px 14px;text-align:center;font-weight:700;}
+  td{padding:11px 14px;text-align:center;border-bottom:1px solid #c8c4b8;}
+  tr:nth-child(even) td{background:#d8d4ca;}
+  tr:hover td{background:#cce0f5;}
+  .highlight-row td{background:linear-gradient(90deg,#fce5a0,#fdf5e0);font-weight:700;color:var(--red);}
+
+  /* SIM BG */
+  .sim-bg{background:linear-gradient(135deg,#0d1117 0%,#0a1628 50%,#0d1f3c 100%);padding:60px 20px;position:relative;overflow:hidden;}
+  .sim-bg::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 20% 80%,rgba(212,160,23,0.08) 0%,transparent 50%),radial-gradient(ellipse at 80% 20%,rgba(26,188,156,0.08) 0%,transparent 50%);}
+  .sim-bg .section-title{color:white;position:relative;}
+  .sim-bg .section-sub{color:rgba(255,255,255,0.55);position:relative;}
+  .sim-closing{background:linear-gradient(90deg,rgba(192,57,43,0.2),rgba(212,160,23,0.2),rgba(192,57,43,0.2));border:1px solid rgba(212,160,23,0.5);border-radius:12px;padding:20px 24px;margin-top:20px;text-align:center;}
+  .sim-closing p{color:white;font-weight:700;font-size:1.05rem;font-family:'Playfair Display',serif;}
+  .sim-closing span{color:var(--gold-light);}
+
+  /* PARTNER */
+  .partner-bg{background:linear-gradient(160deg,#e2dece 0%,#d8d4ca 100%);padding:60px 20px;border-top:6px solid var(--navy);}
+  .partner-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:30px;}
+  .partner-stat{background:#ede9e0;border-radius:14px;padding:22px 18px;text-align:center;border:2px solid #c0bdb0;box-shadow:0 4px 16px rgba(0,0,0,0.08);transition:transform 0.3s;}
+  .partner-stat:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(0,0,0,0.14);}
+  .partner-stat .stat-icon{font-size:2.2rem;margin-bottom:10px;}
+  .partner-stat .stat-val{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:900;color:var(--navy);}
+  .partner-stat .stat-label{font-size:0.8rem;color:#555;margin-top:4px;}
+  .partner-keunggulan{background:linear-gradient(135deg,var(--navy),#1a2d5a);border-radius:16px;padding:28px 24px;margin-top:24px;color:white;}
+  .partner-keunggulan h3{font-family:'Playfair Display',serif;font-size:1.1rem;margin-bottom:14px;color:var(--gold-light);}
+  .keunggulan-list{display:flex;flex-wrap:wrap;gap:12px;}
+  .k-item{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.2);border-radius:10px;padding:10px 16px;font-size:0.85rem;font-weight:600;}
+  .k-item span{display:block;font-size:0.75rem;color:rgba(255,255,255,0.6);font-weight:400;margin-top:2px;}
+
+  /* CTA */
+  .cta-bg{background:linear-gradient(135deg,#C0392B 0%,#922b21 50%,#7d1220 100%);padding:60px 20px;text-align:center;position:relative;overflow:hidden;}
+  .cta-bg::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(212,160,23,0.15) 0%,transparent 60%);}
+  .cta-bg h2{font-family:'Playfair Display',serif;color:white;font-size:clamp(1.5rem,4vw,2.4rem);font-weight:900;margin-bottom:16px;position:relative;}
+  .cta-bg h2 em{color:var(--gold-light);font-style:normal;}
+  .cta-bg p{color:rgba(255,255,255,0.85);font-size:1rem;max-width:580px;margin:0 auto 30px;position:relative;}
+  .join-steps{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:32px;position:relative;}
+  .join-step{background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);border-radius:12px;padding:14px 18px;text-align:center;min-width:130px;}
+  .join-step .step-num{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--gold-light);line-height:1;}
+  .join-step .step-text{font-size:0.8rem;color:rgba(255,255,255,0.85);margin-top:6px;font-weight:600;}
+  .investasi-box{background:rgba(255,255,255,0.1);border:2px solid var(--gold-light);border-radius:16px;padding:24px 28px;max-width:560px;margin:0 auto 28px;position:relative;}
+  .investasi-big{font-family:'Playfair Display',serif;font-size:3rem;font-weight:900;color:white;margin:4px 0;}
+  .lisensi-info{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:16px;}
+  .lisensi-badge{background:rgba(255,255,255,0.15);border:1px solid rgba(255,255,255,0.3);border-radius:10px;padding:10px 16px;text-align:center;}
+  .lisensi-badge .lb-icon{font-size:1.5rem;margin-bottom:4px;}
+  .lisensi-badge .lb-text{font-size:0.8rem;color:white;font-weight:600;}
+  .lisensi-badge .lb-sub{font-size:0.7rem;color:rgba(255,255,255,0.6);}
+  .tebak-box{background:linear-gradient(90deg,rgba(212,160,23,0.25),rgba(212,160,23,0.1));border:2px dashed var(--gold-light);border-radius:14px;padding:20px 24px;max-width:500px;margin:0 auto;position:relative;}
+  .tebak-box p{color:white;font-weight:700;font-size:1rem;margin-bottom:8px;}
+  .tebak-answer{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--gold-light);}
+  .tebak-note{font-size:0.82rem;color:rgba(255,255,255,0.7);margin-top:6px;}
+
+  .footer{background:var(--navy);color:rgba(255,255,255,0.5);text-align:center;padding:24px 20px;font-size:0.8rem;}
+  .footer strong{color:var(--gold-light);}
+
+  @media(max-width:600px){
+    .level-card{flex-direction:column;text-align:center;}
+    .level-badge{border-top:1px solid rgba(255,255,255,0.2);padding-top:12px;width:100%;}
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge">🏆 Peluang Bisnis Eksklusif 2026</div>
+  <h1>Kompensasi Pemilik Bisnis<br><span>"Franchise"</span> Agency</h1>
+  <div style="margin-top:6px;margin-bottom:18px;">
+    <span style="font-family:'Playfair Display',serif;font-size:clamp(1.1rem,3vw,1.6rem);color:var(--gold-light);font-weight:700;">MSIG Life Indonesia — 2026</span>
+  </div>
+  <p class="hero-sub">Bangun imperium finansial Anda bersama perusahaan asuransi berusia lebih dari 350 tahun yang beroperasi di 48 negara di seluruh dunia</p>
+  <div class="hero-pills">
+    <div class="hero-pill">✅ Tanpa Modal Usaha</div>
+    <div class="hero-pill">✅ Passive Income 8 Generasi</div>
+    <div class="hero-pill">✅ Legacy Untuk Keluarga</div>
+    <div class="hero-pill">✅ Automatic Promotion</div>
+    <div class="hero-pill">✅ Penghasilan Tak Terbatas</div>
+  </div>
+  <div class="hero-logo">MSIG LIFE INDONESIA 🇮🇩</div>
+</div>
+
+<!-- JENJANG KARIR -->
+<div class="career-bg">
+  <div style="max-width:980px;margin:0 auto;">
+    <h2 class="section-title" style="color:white;">⭐ Jenjang Karir & Posisi</h2>
+    <p class="section-sub" style="color:rgba(255,255,255,0.6);">Sistem Fleksibel & Likuid — Automatic Promotion berdasarkan pencapaian nyata</p>
+    <div class="divider"><span class="divider-icon">💎</span></div>
+    <div class="ladder">
+      <div class="level-card level-fc">
+        <div class="level-icon-wrap"><div class="level-icon">🧑‍💼</div></div>
+        <div class="level-info">
+          <div class="level-tag">Level 1 — Titik Awal</div>
+          <h3>Financial Consultant (FC)</h3>
+          <ul>
+            <li>Mulai karir sebagai konsultan keuangan profesional bersertifikat OJK</li>
+            <li>Komisi 30% premi pokok tahun ke-1 & ke-2</li>
+            <li>Special Production Bonus (SPB), Half Year Bonus & Year End Bonus</li>
+            <li>Kembangkan tim → Promosi Otomatis ke BP* dalam ≥ 6 bulan</li>
+          </ul>
+        </div>
+        <div class="level-badge"><div class="badge-val">30%</div><div class="badge-label">Komisi<br>Thn 1-2</div></div>
+      </div>
+      <div class="ladder-connector"></div>
+      <div class="arrow-up">⬆ PROMOSI OTOMATIS ke BP*</div>
+      <div class="ladder-connector"></div>
+      <div class="level-card level-bp1">
+        <div class="level-icon-wrap"><div class="level-stars">★</div><div class="level-icon">🎖️</div></div>
+        <div class="level-info">
+          <div class="level-tag">Level 2 — Pemimpin Tim</div>
+          <h3>Business Partner ★ (BP*)</h3>
+          <ul>
+            <li>Min. APE Rp 200 juta/tahun + Min. Persistency 75%</li>
+            <li>Min. bergabung 6 bulan dengan MSIG Life</li>
+            <li>Overriding 30% (Thn 1) & 20% (Thn 2) atas produksi FC</li>
+            <li>Recruiting Bonus & Extra Overriding dari SPB/HYB/YEB tim</li>
+          </ul>
+        </div>
+        <div class="level-badge"><div class="badge-val">30%</div><div class="badge-label">Overriding<br>Thn 1</div></div>
+      </div>
+      <div class="ladder-connector"></div>
+      <div class="arrow-up" style="color:#3498db;">⬆ PROMOSI OTOMATIS ke BP**</div>
+      <div class="ladder-connector"></div>
+      <div class="level-card level-bp2">
+        <div class="level-icon-wrap"><div class="level-stars">★★</div><div class="level-icon">🏅</div></div>
+        <div class="level-info">
+          <div class="level-tag">Level 3 — Senior Leader</div>
+          <h3>Business Partner ★★ (BP**)</h3>
+          <ul>
+            <li>Min. APE Rp 400 juta/tahun + Min. Persistency 75%</li>
+            <li>Min. 2 active FC (APE 60 jt/FC) atau 4 active FC (APE 30 jt/FC)</li>
+            <li>Overriding 20% (Thn 1) & 10% (Thn 2) atas produksi tim</li>
+            <li>Promotion Bonus 12 bulan saat dipromosikan ke BP***</li>
+          </ul>
+        </div>
+        <div class="level-badge"><div class="badge-val">20%</div><div class="badge-label">Overriding<br>Thn 1</div></div>
+      </div>
+      <div class="ladder-connector"></div>
+      <div class="arrow-up" style="color:var(--gold);">⬆ PROMOSI OTOMATIS ke BP***</div>
+      <div class="ladder-connector"></div>
+      <div class="level-card level-bp3">
+        <div class="level-icon-wrap"><div class="level-stars">★★★</div><div class="level-icon">👑</div></div>
+        <div class="level-info">
+          <div class="level-tag">Level 4 — Puncak Tertinggi</div>
+          <h3>Business Partner ★★★ (BP***)</h3>
+          <ul>
+            <li>Min. APE Rp 600 juta/tahun + Min. Persistency 75%</li>
+            <li>Min. 2 active FC (APE 60 jt/FC) atau 4 active FC (APE 30 jt/FC)</li>
+            <li>Generation Bonus hingga 8 generasi BP*** di bawah Anda</li>
+            <li>Legacy — seluruh benefit dapat diwariskan ke keluarga inti</li>
+          </ul>
+        </div>
+        <div class="level-badge"><div class="badge-val">20%</div><div class="badge-label">Overriding<br>+ Gen Bonus</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SIMULASI FC -->
+<div style="background:linear-gradient(160deg,#d4eade 0%,#cce0f0 100%);padding:60px 20px;border-top:4px solid #27ae60;">
+  <div style="max-width:960px;margin:0 auto;">
+    <h2 class="section-title">💼 Simulasi Penghasilan <span>Financial Consultant (FC)</span></h2>
+    <p class="section-sub">Sebelum Dipromosi ke BP* — Penjualan Premi Rp 25 Juta/Bulan</p>
+    <div class="divider"><span class="divider-icon">🧮</span></div>
+
+    <div style="background:linear-gradient(135deg,#0a1628,#1a2d5a);border-radius:16px;padding:22px 28px;margin-bottom:30px;text-align:center;border:2px solid rgba(212,160,23,0.4);">
+      <p style="color:rgba(255,255,255,0.6);font-size:0.8rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;">Pertanyaan Penting Sebelum Anda Mulai</p>
+      <p style="font-family:'Playfair Display',serif;color:var(--gold-light);font-size:clamp(1rem,2.5vw,1.35rem);font-weight:700;line-height:1.5;">🎯 Berapa Target Income Anda Per Bulan Sebelum Dipromosi ke BP* ?</p>
+      <p style="color:rgba(255,255,255,0.65);font-size:0.85rem;margin-top:10px;">Dengan 2 strategi sederhana: <strong style="color:white;">Jual + Rekrut</strong> — inilah potensi penghasilan Anda dalam 6 bulan pertama.</p>
+    </div>
+
+    <div style="background:#1e3050;border-radius:14px;padding:18px 24px;margin-bottom:28px;display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:center;">
+      <div style="text-align:center;color:white;"><div style="font-size:0.7rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Premi Sendiri/Bln</div><div style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:#2ecc71;">Rp 25 Juta</div></div>
+      <div style="color:rgba(255,255,255,0.25);font-size:1.2rem;">│</div>
+      <div style="text-align:center;color:white;"><div style="font-size:0.7rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Rekrut per Bulan</div><div style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:#f39c12;">2 FC Baru</div></div>
+      <div style="color:rgba(255,255,255,0.25);font-size:1.2rem;">│</div>
+      <div style="text-align:center;color:white;"><div style="font-size:0.7rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Penjualan FC Downline</div><div style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:#3498db;">Rp 25 Juta/Bln</div></div>
+      <div style="color:rgba(255,255,255,0.25);font-size:1.2rem;">│</div>
+      <div style="text-align:center;color:white;"><div style="font-size:0.7rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Bonus Rekrut/FC/Bln</div><div style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:#e74c3c;">Rp 750 Ribu</div><div style="font-size:0.68rem;color:rgba(255,255,255,0.4);margin-top:2px;">10% × FYC downline</div></div>
+    </div>
+
+    <h3 style="font-weight:800;color:#1a4a2a;margin-bottom:14px;font-size:1rem;">🟢 A. Penghasilan dari Penjualan Pribadi</h3>
+    <div style="overflow-x:auto;margin-bottom:28px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.87rem;">
+        <thead><tr>
+          <th style="background:#0a1628;color:white;padding:11px 14px;text-align:left;">Komponen</th>
+          <th style="background:#0a1628;color:white;padding:11px 14px;text-align:center;">Perhitungan</th>
+          <th style="background:#0a1628;color:white;padding:11px 14px;text-align:center;">Rate</th>
+          <th style="background:#1a5e35;color:white;padding:11px 14px;text-align:right;">Per Bulan</th>
+          <th style="background:#1a4a7a;color:white;padding:11px 14px;text-align:right;">Per Tahun</th>
+          <th style="background:#0a1628;color:#f5d06a;padding:11px 14px;text-align:center;">Kapan Diterima</th>
+        </tr></thead>
+        <tbody>
+          <tr style="background:#c8e6c9;"><td style="padding:11px 14px;border-bottom:1px solid #a0c8a8;font-weight:700;color:#1a5e35;">Komisi Pokok (FYC Basic)</td><td style="padding:11px 14px;border-bottom:1px solid #a0c8a8;text-align:center;color:#222;">30% × Rp 25 Jt</td><td style="padding:11px 14px;border-bottom:1px solid #a0c8a8;text-align:center;font-weight:800;color:#27ae60;">30%</td><td style="padding:11px 14px;border-bottom:1px solid #a0c8a8;text-align:right;font-weight:800;color:#1a5e35;">Rp 7.500.000</td><td style="padding:11px 14px;border-bottom:1px solid #a0c8a8;text-align:right;font-weight:700;color:#1a4a7a;">Rp 90.000.000</td><td style="padding:11px 14px;border-bottom:1px solid #a0c8a8;text-align:center;font-size:0.78rem;color:#444;">Tiap bulan</td></tr>
+          <tr style="background:#fff3c0;"><td style="padding:11px 14px;border-bottom:1px solid #e0c870;font-weight:700;color:#7d4e00;">Special Production Bonus (SPB)</td><td style="padding:11px 14px;border-bottom:1px solid #e0c870;text-align:center;color:#222;font-size:0.82rem;">APE ≥ Rp 25 Jt/bln → rate 30%<br>30% × FYC/Bln</td><td style="padding:11px 14px;border-bottom:1px solid #e0c870;text-align:center;font-weight:800;color:#c07800;">30%</td><td style="padding:11px 14px;border-bottom:1px solid #e0c870;text-align:right;font-weight:800;color:#7d4e00;">Rp 2.250.000</td><td style="padding:11px 14px;border-bottom:1px solid #e0c870;text-align:right;font-weight:700;color:#1a4a7a;">Rp 27.000.000</td><td style="padding:11px 14px;border-bottom:1px solid #e0c870;text-align:center;font-size:0.78rem;color:#444;">Bulan berikutnya</td></tr>
+          <tr style="background:linear-gradient(90deg,#a8d8b0,#a8c8e8);"><td colspan="3" style="padding:12px 14px;border-bottom:2px solid #27ae60;font-weight:900;color:#0a3d1a;font-size:0.92rem;">✅ INCOME RUTIN / BULAN (Komisi + SPB)</td><td style="padding:12px 14px;border-bottom:2px solid #27ae60;text-align:right;font-weight:900;color:#0a3d1a;font-size:1.05rem;">Rp 9.750.000</td><td style="padding:12px 14px;border-bottom:2px solid #27ae60;text-align:right;font-weight:900;color:#1a4a7a;font-size:1.05rem;">Rp 117.000.000</td><td style="padding:12px 14px;border-bottom:2px solid #27ae60;text-align:center;font-size:0.78rem;color:#0a3d1a;font-weight:700;">Rutin tiap bulan ✔</td></tr>
+          <tr style="background:#f8ddb0;"><td style="padding:11px 14px;border-bottom:1px solid #d8b880;font-weight:700;color:#7d3a00;">Half Year Bonus — bersih</td><td style="padding:11px 14px;border-bottom:1px solid #d8b880;text-align:center;color:#222;font-size:0.82rem;">APE 6 bln = 150 Jt → rate 40%<br>(40%×FYC 6bln) − SPB 6bln</td><td style="padding:11px 14px;border-bottom:1px solid #d8b880;text-align:center;font-weight:800;color:#c06800;">40%</td><td style="padding:11px 14px;border-bottom:1px solid #d8b880;text-align:center;color:#888;font-style:italic;">—</td><td style="padding:11px 14px;border-bottom:1px solid #d8b880;text-align:right;font-weight:800;color:#7d3a00;">Rp 4.500.000</td><td style="padding:11px 14px;border-bottom:1px solid #d8b880;text-align:center;font-size:0.78rem;color:#444;">Dibayar Juli</td></tr>
+          <tr style="background:#f8c8c8;"><td style="padding:11px 14px;border-bottom:1px solid #d89090;font-weight:700;color:#7d1220;">Year End Bonus — bersih</td><td style="padding:11px 14px;border-bottom:1px solid #d89090;text-align:center;color:#222;font-size:0.82rem;">APE 12 bln = 300 Jt → rate 50%<br>(50%×FYC 12bln) − (SPB+HYB)</td><td style="padding:11px 14px;border-bottom:1px solid #d89090;text-align:center;font-weight:800;color:#c0392b;">50%</td><td style="padding:11px 14px;border-bottom:1px solid #d89090;text-align:center;color:#888;font-style:italic;">—</td><td style="padding:11px 14px;border-bottom:1px solid #d89090;text-align:right;font-weight:800;color:#7d1220;">Rp 13.500.000</td><td style="padding:11px 14px;border-bottom:1px solid #d89090;text-align:center;font-size:0.78rem;color:#444;">Dibayar Jan thn 2</td></tr>
+          <tr style="background:linear-gradient(90deg,#0a1628,#1a2d5a);"><td colspan="3" style="padding:13px 16px;font-weight:900;color:white;font-size:0.92rem;">🏆 TOTAL PENGHASILAN DARI PENJUALAN PRIBADI (Tahun 1)</td><td style="padding:13px 16px;text-align:right;color:#2ecc71;font-weight:900;font-size:0.95rem;">≈ Rp 11,25 Jt<br><span style="font-size:0.68rem;color:rgba(255,255,255,0.45);font-weight:400;">(rata-rata/bln)</span></td><td style="padding:13px 16px;text-align:right;color:var(--gold-light);font-weight:900;font-size:1.15rem;">Rp 135.000.000</td><td style="padding:13px 16px;text-align:center;color:rgba(255,255,255,0.5);font-size:0.75rem;">Akumulasi 12 bulan</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="font-weight:800;color:#5a1a1a;margin-bottom:6px;font-size:1rem;">🤝 B. Simulasi Bonus Rekrut — 6 Bulan Menuju BP*</h3>
+    <p style="color:#333;font-size:0.85rem;margin-bottom:14px;">Rekrut 2 FC baru tiap bulan. Bonus Rekrut = 10% × FYC Basic tiap FC downline aktif = Rp 750.000/FC/bulan.</p>
+    <div style="background:#e8e0d0;border:2px dashed #c0392b;border-radius:12px;padding:13px 18px;margin-bottom:16px;text-align:center;font-size:0.84rem;color:#333;">
+      <strong style="color:var(--navy);">Rumus:</strong> RB/Bulan = Jumlah FC Aktif × 10% × Rp 7.500.000 = Jumlah FC Aktif × <strong style="color:#c0392b;">Rp 750.000</strong>
+    </div>
+    <div style="overflow-x:auto;margin-bottom:24px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.86rem;">
+        <thead><tr>
+          <th style="background:#922b21;color:white;padding:11px 12px;text-align:center;">BULAN</th>
+          <th style="background:#922b21;color:white;padding:11px 12px;text-align:center;">FC Baru Direkrut</th>
+          <th style="background:#922b21;color:white;padding:11px 12px;text-align:center;">Total FC Aktif</th>
+          <th style="background:#6a1018;color:white;padding:11px 12px;text-align:right;">Bonus Rekrut /Bln</th>
+          <th style="background:#1a5e35;color:white;padding:11px 12px;text-align:right;">Income Jual Sendiri /Bln</th>
+          <th style="background:#0a3d5c;color:white;padding:11px 12px;text-align:right;">TOTAL INCOME /Bln</th>
+          <th style="background:#0a1628;color:#f5d06a;padding:11px 12px;text-align:right;">Kumulatif 6 Bln</th>
+        </tr></thead>
+        <tbody>
+          <tr style="background:#fad8d8;"><td style="padding:12px;text-align:center;font-weight:900;color:#922b21;border-bottom:1px solid #e8b8b8;font-size:1rem;">1</td><td style="padding:12px;text-align:center;color:#444;border-bottom:1px solid #e8b8b8;">+2 FC</td><td style="padding:12px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #e8b8b8;">2 FC</td><td style="padding:12px;text-align:right;font-weight:800;color:#922b21;border-bottom:1px solid #e8b8b8;">Rp 1.500.000<br><span style="font-size:0.72rem;color:#888;font-weight:400;">2×Rp 750 rb</span></td><td style="padding:12px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #e8b8b8;">Rp 9.750.000</td><td style="padding:12px;text-align:right;font-weight:900;color:#0a3d5c;border-bottom:1px solid #e8b8b8;font-size:1rem;">Rp 11.250.000</td><td style="padding:12px;text-align:right;font-weight:800;color:#7d4e00;border-bottom:1px solid #e8b8b8;">Rp 11.250.000</td></tr>
+          <tr style="background:#faeac0;"><td style="padding:12px;text-align:center;font-weight:900;color:#922b21;border-bottom:1px solid #e0c870;font-size:1rem;">2</td><td style="padding:12px;text-align:center;color:#444;border-bottom:1px solid #e0c870;">+2 FC</td><td style="padding:12px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #e0c870;">4 FC</td><td style="padding:12px;text-align:right;font-weight:800;color:#922b21;border-bottom:1px solid #e0c870;">Rp 3.000.000<br><span style="font-size:0.72rem;color:#888;font-weight:400;">4×Rp 750 rb</span></td><td style="padding:12px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #e0c870;">Rp 9.750.000</td><td style="padding:12px;text-align:right;font-weight:900;color:#0a3d5c;border-bottom:1px solid #e0c870;font-size:1rem;">Rp 12.750.000</td><td style="padding:12px;text-align:right;font-weight:800;color:#7d4e00;border-bottom:1px solid #e0c870;">Rp 24.000.000</td></tr>
+          <tr style="background:#c8e8d0;"><td style="padding:12px;text-align:center;font-weight:900;color:#922b21;border-bottom:1px solid #a0c8a8;font-size:1rem;">3</td><td style="padding:12px;text-align:center;color:#444;border-bottom:1px solid #a0c8a8;">+2 FC</td><td style="padding:12px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #a0c8a8;">6 FC</td><td style="padding:12px;text-align:right;font-weight:800;color:#922b21;border-bottom:1px solid #a0c8a8;">Rp 4.500.000<br><span style="font-size:0.72rem;color:#888;font-weight:400;">6×Rp 750 rb</span></td><td style="padding:12px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #a0c8a8;">Rp 9.750.000</td><td style="padding:12px;text-align:right;font-weight:900;color:#0a3d5c;border-bottom:1px solid #a0c8a8;font-size:1rem;">Rp 14.250.000</td><td style="padding:12px;text-align:right;font-weight:800;color:#7d4e00;border-bottom:1px solid #a0c8a8;">Rp 38.250.000</td></tr>
+          <tr style="background:#c0d8f0;"><td style="padding:12px;text-align:center;font-weight:900;color:#922b21;border-bottom:1px solid #90b8e0;font-size:1rem;">4</td><td style="padding:12px;text-align:center;color:#444;border-bottom:1px solid #90b8e0;">+2 FC</td><td style="padding:12px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #90b8e0;">8 FC</td><td style="padding:12px;text-align:right;font-weight:800;color:#922b21;border-bottom:1px solid #90b8e0;">Rp 6.000.000<br><span style="font-size:0.72rem;color:#888;font-weight:400;">8×Rp 750 rb</span></td><td style="padding:12px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #90b8e0;">Rp 9.750.000</td><td style="padding:12px;text-align:right;font-weight:900;color:#0a3d5c;border-bottom:1px solid #90b8e0;font-size:1rem;">Rp 15.750.000</td><td style="padding:12px;text-align:right;font-weight:800;color:#7d4e00;border-bottom:1px solid #90b8e0;">Rp 54.000.000</td></tr>
+          <tr style="background:#e8d8b8;"><td style="padding:12px;text-align:center;font-weight:900;color:#922b21;border-bottom:1px solid #c8b890;font-size:1rem;">5</td><td style="padding:12px;text-align:center;color:#444;border-bottom:1px solid #c8b890;">+2 FC</td><td style="padding:12px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #c8b890;">10 FC</td><td style="padding:12px;text-align:right;font-weight:800;color:#922b21;border-bottom:1px solid #c8b890;">Rp 7.500.000<br><span style="font-size:0.72rem;color:#888;font-weight:400;">10×Rp 750 rb</span></td><td style="padding:12px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #c8b890;">Rp 9.750.000</td><td style="padding:12px;text-align:right;font-weight:900;color:#0a3d5c;border-bottom:1px solid #c8b890;font-size:1rem;">Rp 17.250.000</td><td style="padding:12px;text-align:right;font-weight:800;color:#7d4e00;border-bottom:1px solid #c8b890;">Rp 71.250.000</td></tr>
+          <tr style="background:linear-gradient(90deg,#f8e8b0,#fef5d0);border-top:2px solid var(--gold);">
+            <td style="padding:14px 12px;text-align:center;font-weight:900;color:var(--red);border-bottom:2px solid var(--gold);font-size:1.2rem;">6 🏆</td>
+            <td style="padding:14px 12px;text-align:center;color:#444;border-bottom:2px solid var(--gold);">+2 FC</td>
+            <td style="padding:14px 12px;text-align:center;font-weight:900;color:#0a1628;border-bottom:2px solid var(--gold);font-size:1.05rem;">12 FC</td>
+            <td style="padding:14px 12px;text-align:right;font-weight:900;color:#922b21;border-bottom:2px solid var(--gold);font-size:1rem;">Rp 9.000.000<br><span style="font-size:0.72rem;color:#777;font-weight:400;">12×Rp 750 rb</span></td>
+            <td style="padding:14px 12px;text-align:right;font-weight:900;color:#1a5e35;border-bottom:2px solid var(--gold);font-size:1rem;">Rp 9.750.000</td>
+            <td style="padding:14px 12px;text-align:right;font-weight:900;color:#0a1628;border-bottom:2px solid var(--gold);font-size:1.2rem;background:rgba(212,160,23,0.25);">Rp 18.750.000</td>
+            <td style="padding:14px 12px;text-align:right;font-weight:900;color:var(--red);border-bottom:2px solid var(--gold);font-size:1.1rem;">Rp 90.000.000</td>
+          </tr>
+          <tr style="background:linear-gradient(90deg,#0a1628,#1a2d5a);">
+            <td colspan="3" style="padding:14px 16px;font-weight:900;color:white;font-size:0.9rem;">📊 TOTAL AKUMULASI 6 BULAN</td>
+            <td style="padding:14px 16px;text-align:right;font-weight:900;color:#e74c3c;font-size:0.95rem;">Rp 31.500.000<br><span style="font-size:0.7rem;color:rgba(255,255,255,0.45);font-weight:400;">Total Bonus Rekrut</span></td>
+            <td style="padding:14px 16px;text-align:right;font-weight:900;color:#2ecc71;font-size:0.95rem;">Rp 58.500.000<br><span style="font-size:0.7rem;color:rgba(255,255,255,0.45);font-weight:400;">Total Income Jual</span></td>
+            <td colspan="2" style="padding:14px 16px;text-align:right;font-weight:900;color:var(--gold-light);font-size:1.2rem;">Rp 90.000.000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background:linear-gradient(135deg,#0a1628,#1a3a5a);border-radius:16px;padding:22px 28px;border:2px solid var(--gold);">
+      <p style="color:var(--gold-light);font-weight:800;font-size:0.85rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:14px;">🚀 Status Syarat Promosi ke BP* di Bulan ke-6</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;">
+        <div style="background:rgba(39,174,96,0.2);border:1px solid #27ae60;border-radius:10px;padding:12px 16px;"><div style="color:#2ecc71;font-weight:800;font-size:0.85rem;">✅ Min. Bergabung 6 Bulan</div><div style="color:rgba(255,255,255,0.7);font-size:0.78rem;margin-top:4px;">Bulan ke-6 = syarat terpenuhi</div></div>
+        <div style="background:rgba(39,174,96,0.2);border:1px solid #27ae60;border-radius:10px;padding:12px 16px;"><div style="color:#2ecc71;font-weight:800;font-size:0.85rem;">✅ APE Min. Rp 200 Juta/Thn</div><div style="color:rgba(255,255,255,0.7);font-size:0.78rem;margin-top:4px;">APE Anda: Rp 300 Juta/thn ✔</div></div>
+        <div style="background:rgba(39,174,96,0.2);border:1px solid #27ae60;border-radius:10px;padding:12px 16px;"><div style="color:#2ecc71;font-weight:800;font-size:0.85rem;">✅ Persistency ≥ 75%</div><div style="color:rgba(255,255,255,0.7);font-size:0.78rem;margin-top:4px;">Jaga kualitas nasabah ✔</div></div>
+        <div style="background:rgba(39,174,96,0.2);border:1px solid #27ae60;border-radius:10px;padding:12px 16px;"><div style="color:#2ecc71;font-weight:800;font-size:0.85rem;">✅ 12 FC Aktif Downline</div><div style="color:rgba(255,255,255,0.7);font-size:0.78rem;margin-top:4px;">Sudah rekrut 12 FC di bln ke-6 ✔</div></div>
+      </div>
+      <p style="color:rgba(255,255,255,0.65);font-size:0.8rem;margin-top:14px;font-style:italic;">💡 Setelah promosi ke BP*, Anda berhak atas Overriding 30% dari produksi 12 FC downline — penghasilan berlipat ganda!</p>
+    </div>
+  </div>
+</div>
+
+<!-- SIMULASI BP* -->
+<div style="background:linear-gradient(160deg,#e0d4f0 0%,#d4e8f5 100%);padding:60px 20px;border-top:4px solid #8e44ad;">
+  <div style="max-width:960px;margin:0 auto;">
+    <h2 class="section-title">🎖️ Simulasi Penghasilan <span>Business Partner ★ (BP*)</span></h2>
+    <p class="section-sub">6 Bulan Pertama Setelah Promosi — Overriding, Extra OR, Recruiting Bonus + Penjualan Pribadi</p>
+    <div class="divider"><span class="divider-icon">📊</span></div>
+
+    <!-- KONDISI AWAL BP* -->
+    <div style="background:linear-gradient(135deg,#4a1060,#6c2b8a);border-radius:16px;padding:22px 28px;margin-bottom:28px;border:2px solid rgba(212,160,23,0.5);text-align:center;">
+      <p style="color:rgba(255,255,255,0.6);font-size:0.78rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;">Kondisi Awal Setelah Promosi ke BP*</p>
+      <p style="font-family:'Playfair Display',serif;color:var(--gold-light);font-size:clamp(0.95rem,2.5vw,1.25rem);font-weight:700;line-height:1.5;">🎯 Anda kini memimpin tim dan menerima Overriding dari seluruh produksi downline<br>— penghasilan terus tumbuh seiring tim berkembang</p>
+    </div>
+
+    <!-- ASUMSI STRIP -->
+    <div style="background:#3d1a5a;border-radius:14px;padding:18px 22px;margin-bottom:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:center;">
+      <div style="text-align:center;color:white;">
+        <div style="font-size:0.68rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">FC Downline Awal</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:900;color:#d7a8ff;">10 FC</div>
+      </div>
+      <div style="color:rgba(255,255,255,0.2);">│</div>
+      <div style="text-align:center;color:white;">
+        <div style="font-size:0.68rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">FYC Downline Awal/Bln</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:900;color:#2ecc71;">Rp 50 Juta</div>
+        <div style="font-size:0.67rem;color:rgba(255,255,255,0.4);margin-top:2px;">= Rp 5 jt/FC/bln</div>
+      </div>
+      <div style="color:rgba(255,255,255,0.2);">│</div>
+      <div style="text-align:center;color:white;">
+        <div style="font-size:0.68rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Rekrut Baru/Bln</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:900;color:#f39c12;">2 FC</div>
+        <div style="font-size:0.67rem;color:rgba(255,255,255,0.4);margin-top:2px;">FYC sama Rp 5 jt/bln</div>
+      </div>
+      <div style="color:rgba(255,255,255,0.2);">│</div>
+      <div style="text-align:center;color:white;">
+        <div style="font-size:0.68rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Penjualan Pribadi</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:900;color:#3498db;">Rp 25 Juta/Bln</div>
+        <div style="font-size:0.67rem;color:rgba(255,255,255,0.4);margin-top:2px;">Income: Rp 9,75 jt/bln</div>
+      </div>
+      <div style="color:rgba(255,255,255,0.2);">│</div>
+      <div style="text-align:center;color:white;">
+        <div style="font-size:0.68rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:1px;margin-bottom:4px;">Overriding BP*</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:900;color:var(--gold-light);">30%</div>
+        <div style="font-size:0.67rem;color:rgba(255,255,255,0.4);margin-top:2px;">× FYC downline Thn 1</div>
+      </div>
+    </div>
+
+    <!-- FORMULA BOX -->
+    <div style="background:#f0e8f8;border:2px dashed #8e44ad;border-radius:12px;padding:14px 20px;margin-bottom:20px;font-size:0.83rem;color:#333;">
+      <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start;justify-content:center;">
+        <div><strong style="color:#6c2b8a;">🔵 Overriding (OR):</strong> 30% × FYC Total Downline/Bln</div>
+        <div><strong style="color:#1a5e35;">🟢 Extra OR:</strong> 30% × SPB Downline (SPB/FC = 10% × FYC = Rp 500 rb/FC)</div>
+        <div><strong style="color:#c0392b;">🔴 Recruiting Bonus:</strong> 10% × FYC FC rekrutan = Rp 500 rb/FC/bln</div>
+        <div><strong style="color:#1a4a7a;">🔷 Income Pribadi:</strong> Komisi 30% + SPB 30% × Rp 25 Jt = Rp 9.750.000/bln</div>
+      </div>
+    </div>
+
+    <!-- TABEL SIMULASI 6 BULAN -->
+    <div style="overflow-x:auto;margin-bottom:24px;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.83rem;min-width:820px;">
+        <thead>
+          <tr>
+            <th style="background:#4a1060;color:white;padding:10px 10px;text-align:center;font-size:0.75rem;">BULAN</th>
+            <th style="background:#4a1060;color:white;padding:10px 10px;text-align:center;font-size:0.75rem;">Total FC<br>Downline</th>
+            <th style="background:#4a1060;color:white;padding:10px 10px;text-align:center;font-size:0.75rem;">FYC Total<br>Downline/Bln</th>
+            <th style="background:#5a1a78;color:#d7a8ff;padding:10px 10px;text-align:right;font-size:0.75rem;">Overriding<br>30% × FYC</th>
+            <th style="background:#1a5e35;color:#a8f0c0;padding:10px 10px;text-align:right;font-size:0.75rem;">Extra OR<br>30% × SPB</th>
+            <th style="background:#7d1220;color:#f7c0c0;padding:10px 10px;text-align:right;font-size:0.75rem;">Recruiting<br>Bonus (RB)</th>
+            <th style="background:#1a4a7a;color:#a8d4f8;padding:10px 10px;text-align:right;font-size:0.75rem;">Income<br>Pribadi</th>
+            <th style="background:#0a1628;color:#f5d06a;padding:10px 10px;text-align:right;font-size:0.75rem;">TOTAL<br>/Bulan</th>
+            <th style="background:#0a1628;color:var(--teal);padding:10px 10px;text-align:right;font-size:0.75rem;">Kumulatif<br>6 Bulan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Bulan 1: 10+2=12 FC, FYC=60jt, OR=18jt, SPBdl=6jt, ExtraOR=1.8jt, RB=1jt, Pribadi=9.75jt, Total=30.55jt, Kum=30.55jt -->
+          <tr style="background:#f0e4ff;">
+            <td style="padding:11px 10px;text-align:center;font-weight:900;color:#6c2b8a;border-bottom:1px solid #d8b8f0;font-size:1rem;">1</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #d8b8f0;">12 FC</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#1a5e35;border-bottom:1px solid #d8b8f0;">Rp 60.000.000<br><span style="font-size:0.7rem;color:#777;font-weight:400;">12 × Rp 5 jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#6c2b8a;border-bottom:1px solid #d8b8f0;">Rp 18.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×60jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #d8b8f0;">Rp 1.800.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×(12×500rb)</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#922b21;border-bottom:1px solid #d8b8f0;">Rp 1.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">2 FC×500rb</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a4a7a;border-bottom:1px solid #d8b8f0;">Rp 9.750.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:900;color:#0a1628;border-bottom:1px solid #d8b8f0;font-size:1rem;background:rgba(212,160,23,0.12);">Rp 30.550.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#1a7a60;border-bottom:1px solid #d8b8f0;">Rp 30.550.000</td>
+          </tr>
+          <!-- Bulan 2: 14 FC, FYC=70jt, OR=21jt, ExtraOR=2.1jt, RB=2jt, Total=34.85jt, Kum=65.4jt -->
+          <tr style="background:#e4f8ea;">
+            <td style="padding:11px 10px;text-align:center;font-weight:900;color:#6c2b8a;border-bottom:1px solid #b0d8b8;font-size:1rem;">2</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #b0d8b8;">14 FC</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#1a5e35;border-bottom:1px solid #b0d8b8;">Rp 70.000.000<br><span style="font-size:0.7rem;color:#777;font-weight:400;">14 × Rp 5 jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#6c2b8a;border-bottom:1px solid #b0d8b8;">Rp 21.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×70jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #b0d8b8;">Rp 2.100.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×(14×500rb)</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#922b21;border-bottom:1px solid #b0d8b8;">Rp 2.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">4 FC×500rb</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a4a7a;border-bottom:1px solid #b0d8b8;">Rp 9.750.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:900;color:#0a1628;border-bottom:1px solid #b0d8b8;font-size:1rem;background:rgba(212,160,23,0.12);">Rp 34.850.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#1a7a60;border-bottom:1px solid #b0d8b8;">Rp 65.400.000</td>
+          </tr>
+          <!-- Bulan 3: 16 FC, FYC=80jt, OR=24jt, ExtraOR=2.4jt, RB=3jt, Total=39.15jt, Kum=104.55jt -->
+          <tr style="background:#d8eeff;">
+            <td style="padding:11px 10px;text-align:center;font-weight:900;color:#6c2b8a;border-bottom:1px solid #a0c0e8;font-size:1rem;">3</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #a0c0e8;">16 FC</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#1a5e35;border-bottom:1px solid #a0c0e8;">Rp 80.000.000<br><span style="font-size:0.7rem;color:#777;font-weight:400;">16 × Rp 5 jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#6c2b8a;border-bottom:1px solid #a0c0e8;">Rp 24.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×80jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #a0c0e8;">Rp 2.400.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×(16×500rb)</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#922b21;border-bottom:1px solid #a0c0e8;">Rp 3.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">6 FC×500rb</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a4a7a;border-bottom:1px solid #a0c0e8;">Rp 9.750.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:900;color:#0a1628;border-bottom:1px solid #a0c0e8;font-size:1rem;background:rgba(212,160,23,0.12);">Rp 39.150.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#1a7a60;border-bottom:1px solid #a0c0e8;">Rp 104.550.000</td>
+          </tr>
+          <!-- Bulan 4: 18 FC, FYC=90jt, OR=27jt, ExtraOR=2.7jt, RB=4jt, Total=43.45jt, Kum=148jt -->
+          <tr style="background:#fff0d4;">
+            <td style="padding:11px 10px;text-align:center;font-weight:900;color:#6c2b8a;border-bottom:1px solid #e0c880;font-size:1rem;">4</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #e0c880;">18 FC</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#1a5e35;border-bottom:1px solid #e0c880;">Rp 90.000.000<br><span style="font-size:0.7rem;color:#777;font-weight:400;">18 × Rp 5 jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#6c2b8a;border-bottom:1px solid #e0c880;">Rp 27.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×90jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #e0c880;">Rp 2.700.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×(18×500rb)</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#922b21;border-bottom:1px solid #e0c880;">Rp 4.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">8 FC×500rb</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a4a7a;border-bottom:1px solid #e0c880;">Rp 9.750.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:900;color:#0a1628;border-bottom:1px solid #e0c880;font-size:1rem;background:rgba(212,160,23,0.12);">Rp 43.450.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#1a7a60;border-bottom:1px solid #e0c880;">Rp 148.000.000</td>
+          </tr>
+          <!-- Bulan 5: 20 FC, FYC=100jt, OR=30jt, ExtraOR=3jt, RB=5jt, Total=47.75jt, Kum=195.75jt -->
+          <tr style="background:#ffd8d8;">
+            <td style="padding:11px 10px;text-align:center;font-weight:900;color:#6c2b8a;border-bottom:1px solid #e0a0a0;font-size:1rem;">5</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#0a1628;border-bottom:1px solid #e0a0a0;">20 FC</td>
+            <td style="padding:11px 10px;text-align:center;font-weight:800;color:#1a5e35;border-bottom:1px solid #e0a0a0;">Rp 100.000.000<br><span style="font-size:0.7rem;color:#777;font-weight:400;">20 × Rp 5 jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#6c2b8a;border-bottom:1px solid #e0a0a0;">Rp 30.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×100jt</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a5e35;border-bottom:1px solid #e0a0a0;">Rp 3.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×(20×500rb)</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#922b21;border-bottom:1px solid #e0a0a0;">Rp 5.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">10 FC×500rb</span></td>
+            <td style="padding:11px 10px;text-align:right;font-weight:700;color:#1a4a7a;border-bottom:1px solid #e0a0a0;">Rp 9.750.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:900;color:#0a1628;border-bottom:1px solid #e0a0a0;font-size:1rem;background:rgba(212,160,23,0.12);">Rp 47.750.000</td>
+            <td style="padding:11px 10px;text-align:right;font-weight:800;color:#1a7a60;border-bottom:1px solid #e0a0a0;">Rp 195.750.000</td>
+          </tr>
+          <!-- Bulan 6: 22 FC, FYC=110jt, OR=33jt, ExtraOR=3.3jt, RB=6jt, Total=52.05jt, Kum=247.8jt -->
+          <tr style="background:linear-gradient(90deg,#f0e0ff,#fff8d0);border-top:2px solid var(--gold);">
+            <td style="padding:13px 10px;text-align:center;font-weight:900;color:#4a1060;border-bottom:2px solid var(--gold);font-size:1.2rem;">6 🏆</td>
+            <td style="padding:13px 10px;text-align:center;font-weight:900;color:#0a1628;border-bottom:2px solid var(--gold);">22 FC</td>
+            <td style="padding:13px 10px;text-align:center;font-weight:900;color:#1a5e35;border-bottom:2px solid var(--gold);">Rp 110.000.000<br><span style="font-size:0.7rem;color:#777;font-weight:400;">22 × Rp 5 jt</span></td>
+            <td style="padding:13px 10px;text-align:right;font-weight:900;color:#4a1060;border-bottom:2px solid var(--gold);font-size:1rem;">Rp 33.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×110jt</span></td>
+            <td style="padding:13px 10px;text-align:right;font-weight:800;color:#1a5e35;border-bottom:2px solid var(--gold);">Rp 3.300.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">30%×(22×500rb)</span></td>
+            <td style="padding:13px 10px;text-align:right;font-weight:800;color:#922b21;border-bottom:2px solid var(--gold);">Rp 6.000.000<br><span style="font-size:0.7rem;color:#888;font-weight:400;">12 FC×500rb</span></td>
+            <td style="padding:13px 10px;text-align:right;font-weight:800;color:#1a4a7a;border-bottom:2px solid var(--gold);">Rp 9.750.000</td>
+            <td style="padding:13px 10px;text-align:right;font-weight:900;color:#0a1628;border-bottom:2px solid var(--gold);font-size:1.2rem;background:rgba(212,160,23,0.25);">Rp 52.050.000</td>
+            <td style="padding:13px 10px;text-align:right;font-weight:900;color:var(--red);border-bottom:2px solid var(--gold);font-size:1.1rem;">Rp 247.800.000</td>
+          </tr>
+          <!-- TOTAL -->
+          <tr style="background:linear-gradient(90deg,#3d1a5a,#0a1628);">
+            <td colspan="3" style="padding:14px 12px;font-weight:900;color:white;font-size:0.88rem;">📊 AKUMULASI TOTAL 6 BULAN</td>
+            <td style="padding:14px 10px;text-align:right;font-weight:900;color:#d7a8ff;font-size:0.9rem;">Rp 153.000.000<br><span style="font-size:0.68rem;color:rgba(255,255,255,0.4);font-weight:400;">Total Overriding</span></td>
+            <td style="padding:14px 10px;text-align:right;font-weight:900;color:#a8f0c0;font-size:0.9rem;">Rp 15.300.000<br><span style="font-size:0.68rem;color:rgba(255,255,255,0.4);font-weight:400;">Total Extra OR</span></td>
+            <td style="padding:14px 10px;text-align:right;font-weight:900;color:#f7c0c0;font-size:0.9rem;">Rp 21.000.000<br><span style="font-size:0.68rem;color:rgba(255,255,255,0.4);font-weight:400;">Total RB</span></td>
+            <td style="padding:14px 10px;text-align:right;font-weight:900;color:#a8d4f8;font-size:0.9rem;">Rp 58.500.000<br><span style="font-size:0.68rem;color:rgba(255,255,255,0.4);font-weight:400;">Total Income Pribadi</span></td>
+            <td colspan="2" style="padding:14px 12px;text-align:right;font-weight:900;color:var(--gold-light);font-size:1.25rem;">Rp 247.800.000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- SUMMARY CARDS -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-bottom:24px;">
+      <div style="background:linear-gradient(135deg,#ede0ff,#d8c0f8);border:2px solid #8e44ad;border-radius:14px;padding:16px;text-align:center;">
+        <div style="font-size:0.68rem;color:#4a1060;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Overriding Bln 6</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:#4a1060;">Rp 33 Jt</div>
+        <div style="font-size:0.7rem;color:#555;margin-top:4px;">30% × Rp 110 jt FYC</div>
+      </div>
+      <div style="background:linear-gradient(135deg,#d4edda,#b8ddc8);border:2px solid #27ae60;border-radius:14px;padding:16px;text-align:center;">
+        <div style="font-size:0.68rem;color:#1a5e35;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Extra OR Bln 6</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:#1a5e35;">Rp 3,3 Jt</div>
+        <div style="font-size:0.7rem;color:#555;margin-top:4px;">30% × SPB 22 FC</div>
+      </div>
+      <div style="background:linear-gradient(135deg,#fde8e8,#f8c8c8);border:2px solid #c0392b;border-radius:14px;padding:16px;text-align:center;">
+        <div style="font-size:0.68rem;color:#7d1220;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Rekruting Bonus Bln 6</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:#7d1220;">Rp 6 Jt</div>
+        <div style="font-size:0.7rem;color:#555;margin-top:4px;">12 FC rekrut × 500 rb</div>
+      </div>
+      <div style="background:linear-gradient(135deg,#ddeeff,#b8d8f8);border:2px solid #2980b9;border-radius:14px;padding:16px;text-align:center;">
+        <div style="font-size:0.68rem;color:#1a4a7a;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Income Pribadi/Bln</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:#1a4a7a;">Rp 9,75 Jt</div>
+        <div style="font-size:0.7rem;color:#555;margin-top:4px;">Komisi + SPB sendiri</div>
+      </div>
+      <div style="background:linear-gradient(135deg,#fff3c0,#fce5a0);border:2px solid var(--gold);border-radius:14px;padding:16px;text-align:center;">
+        <div style="font-size:0.68rem;color:#7d4e00;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Total Income Bln 6</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:#7d4e00;">Rp 52,05 Jt</div>
+        <div style="font-size:0.7rem;color:#555;margin-top:4px;">semua sumber</div>
+      </div>
+      <div style="background:linear-gradient(135deg,#ffd8d8,#f8b8b8);border:2px solid #e74c3c;border-radius:14px;padding:16px;text-align:center;">
+        <div style="font-size:0.68rem;color:#7d1220;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;">Kumulatif 6 Bulan</div>
+        <div style="font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:900;color:#7d1220;">Rp 247,8 Jt</div>
+        <div style="font-size:0.7rem;color:#555;margin-top:4px;">total seluruh penghasilan</div>
+      </div>
+    </div>
+
+    <!-- PERBANDINGAN FC vs BP* -->
+    <div style="background:linear-gradient(135deg,#0a1628,#1a2d5a);border-radius:16px;padding:22px 28px;border:2px solid rgba(212,160,23,0.4);">
+      <p style="color:var(--gold-light);font-weight:800;font-size:0.85rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px;">📈 Perbandingan: FC vs BP* di Bulan ke-6</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+        <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.15);border-radius:12px;padding:18px;text-align:center;">
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.5);margin-bottom:8px;text-transform:uppercase;letter-spacing:1px;">🧑‍💼 Sebagai FC</div>
+          <div style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:#a0a0a0;">Rp 18,75 Jt</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.45);margin-top:6px;">Income rutin + 12 FC downline RB</div>
+        </div>
+        <div style="background:rgba(142,68,173,0.2);border:2px solid #8e44ad;border-radius:12px;padding:18px;text-align:center;">
+          <div style="font-size:0.75rem;color:#d7a8ff;margin-bottom:8px;text-transform:uppercase;letter-spacing:1px;">🎖️ Sebagai BP*</div>
+          <div style="font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:900;color:var(--gold-light);">Rp 52,05 Jt</div>
+          <div style="font-size:0.75rem;color:rgba(255,255,255,0.55);margin-top:6px;">OR + Extra OR + RB + Income Pribadi</div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:16px;background:rgba(212,160,23,0.15);border-radius:10px;padding:12px;">
+        <p style="color:var(--gold-light);font-weight:800;font-size:0.92rem;">🚀 Promosi ke BP* meningkatkan income <strong style="font-size:1.1rem;">2,8× lipat</strong> di bulan yang sama dibandingkan masih sebagai FC!</p>
+      </div>
+      <p style="color:rgba(255,255,255,0.5);font-size:0.75rem;margin-top:14px;text-align:center;font-style:italic;">💡 Semakin cepat Anda naik ke BP**, BP*** — semakin besar multiplier penghasilan Anda dari Overriding bertingkat dan Generation Bonus 8 generasi.</p>
+    </div>
+  </div>
+</div>
+
+<!-- KOMPENSASI PRODUSER -->
+<div style="background:linear-gradient(160deg,#ddd9d0 0%,#d4d0c8 100%);padding:60px 20px;">
+  <div style="max-width:980px;margin:0 auto;">
+    <h2 class="section-title">💰 Semua Kompensasi <span>Anda sebagai Produser</span></h2>
+    <p class="section-sub">Penghasilan personal yang Anda raih dari aktivitas produksi pribadi dan kepemimpinan tim</p>
+    <div class="divider"><span class="divider-icon">🎯</span></div>
+
+    <h3 style="font-weight:800;color:var(--navy);margin-bottom:12px;">📋 A. Komisi Produk (SmiLe Link 99 & Pro 100)</h3>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Jenis Premi</th><th>Tahun ke-1</th><th>Tahun ke-2</th><th>Tahun ke-3</th><th>Tahun ke-4</th><th>Tahun ke-5</th></tr>
+        <tr class="highlight-row"><td><strong>Premi Pokok</strong></td><td>30%</td><td>30%</td><td>7,5%</td><td>7,5%</td><td>7,5%</td></tr>
+        <tr><td>Premi TU Berkala</td><td colspan="5">2% (flat)</td></tr>
+        <tr><td>Premi TU Tunggal</td><td colspan="5">1,75% (flat)</td></tr>
+      </table>
+    </div>
+
+    <h3 style="font-weight:800;color:var(--navy);margin:30px 0 14px;">🎁 B. Bonus & Insentif Produser</h3>
+    <div class="comp-grid">
+      <div class="comp-card personal"><div class="comp-badge p-badge">Personal</div><div class="comp-card-icon">📈</div><h4>Special Production Bonus (SPB)</h4><p>Bonus bulanan berdasarkan N APE vs FYC Basic. Mulai dari <strong>10%–30%</strong> tergantung pencapaian APE (Rp 5 jt hingga ≥ Rp 25 jt/bulan). Dibayar bulan berikutnya.</p></div>
+      <div class="comp-card personal"><div class="comp-badge p-badge">Personal</div><div class="comp-card-icon">🗓️</div><h4>Half Year Bonus (HYB)</h4><p>Bonus semester (Jan–Jun), dibayar Juli. Rate <strong>10%–50%</strong> × FYC Basic, setelah dikurangi SPB yang sudah dibayar. Semakin besar produksi, semakin besar bonus.</p></div>
+      <div class="comp-card personal"><div class="comp-badge p-badge">Personal</div><div class="comp-card-icon">🎊</div><h4>Year End Bonus (YEB)</h4><p>Bonus tahunan (Jan–Des), dibayar Januari tahun berikutnya. Rate <strong>10%–50%</strong> × FYC Basic, setelah dikurangi SPB + HYB. Threshold mulai Rp 60 jt APE/tahun.</p></div>
+      <div class="comp-card personal"><div class="comp-badge p-badge">Personal</div><div class="comp-card-icon">💎</div><h4>Extra Commission</h4><p>Untuk agen berproduksi tinggi. APE ≥ Rp 300 jt mendapat <strong>10%–50%</strong> × FYC Basic, dibayar bulanan. Faktor pengali Persistency 75%+ = 100% payout.</p></div>
+      <div class="comp-card personal"><div class="comp-badge p-badge">Personal</div><div class="comp-card-icon">🔄</div><h4>Persistency Bonus</h4><p>Bonus untuk polis yang terjaga di tahun ke-2. Persistency Ratio ≥ 90% mendapat <strong>30%</strong> × SYC. Mendorong kualitas portfolio, bukan sekadar kuantitas.</p></div>
+      <div class="comp-card leader"><div class="comp-badge l-badge">Leader</div><div class="comp-card-icon">🏗️</div><h4>Overriding (OR)</h4><p>Pendapatan atas produksi tim: <strong>BP*** & BP**: 20%/10%</strong>, <strong>BP*: 30%/20%</strong> (Thn 1/Thn 2). Mengikuti struktur saat polis issued. Termasuk overriding indirect.</p></div>
+      <div class="comp-card leader"><div class="comp-badge l-badge">Leader</div><div class="comp-card-icon">⚡</div><h4>Extra Overriding</h4><p>Direct leader mendapat <strong>30% × SPB/HYB/YEB</strong> yang diterima oleh produser di timnya. Passive bonus otomatis setiap kali anggota tim Anda berprestasi.</p></div>
+      <div class="comp-card leader"><div class="comp-badge l-badge">Leader</div><div class="comp-card-icon">🤝</div><h4>Recruiting Bonus (RB)</h4><p>Khusus FC yang merekrut FC baru: <strong>10% × FYC Basic</strong> dari FC yang direkrut, selama FC tersebut belum promosi atau terminasi. Reward loyalitas membangun tim.</p></div>
+      <div class="comp-card leader"><div class="comp-badge l-badge">Leader</div><div class="comp-card-icon">🚀</div><h4>Promotion Bonus</h4><p>Saat tim Anda dipromosikan, leader lama mendapat <strong>60% × OR × FYC</strong> dari seluruh produksi tim (direct & indirect) selama <strong>12 bulan</strong>.</p></div>
+      <div class="comp-card leader"><div class="comp-badge l-badge">Leader</div><div class="comp-card-icon">🌳</div><h4>Generation Bonus (BP***)</h4><p>FYC & SYC dari <strong>8 generasi BP***</strong> di bawah Anda. Generasi 1: <strong>20%</strong>, Generasi 2–8: <strong>10%</strong> masing-masing. Inilah kunci passive income sesungguhnya.</p></div>
+      <div class="comp-card leader"><div class="comp-badge l-badge">Leader</div><div class="comp-card-icon">🏠</div><h4>AKM Allowance</h4><p>Tunjangan Agency Kantor Mandiri: <strong>33,33% × FYC</strong> tahun pertama, lalu 3,33% tahun ke-2 s/d ke-5. Untuk AKM APE >Rp 3 milyar: 41,67% dan 4,17%.</p></div>
+      <div class="comp-card leader" style="border-color:var(--gold);"><div class="comp-badge" style="background:#fce5a0;color:#7d5a00;">Legacy</div><div class="comp-card-icon">👨‍👩‍👧‍👦</div><h4>Legacy — Warisan Bisnis</h4><p>Semua benefit BP*** dapat diwariskan ke keluarga inti hingga <strong>10 tahun</strong> jika terjadi hal terburuk (meninggal, sakit kritis, cacat total, atau pensiun usia >65 tahun).</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- SIMULASI PASSIVE INCOME -->
+<div class="sim-bg">
+  <div style="max-width:1020px;margin:0 auto;position:relative;">
+    <h2 class="section-title">🌟 Simulasi Passive Income</h2>
+    <h3 style="color:var(--gold-light);text-align:center;font-family:'Playfair Display',serif;font-size:1.2rem;margin-bottom:10px;">Pemilik "Franchise" Agency BP*** — 8 Generasi</h3>
+
+    <div style="background:rgba(255,255,255,0.07);border:2px solid rgba(212,160,23,0.5);border-radius:14px;padding:20px 26px;margin-bottom:28px;max-width:860px;margin-left:auto;margin-right:auto;">
+      <p style="color:var(--gold-light);font-weight:800;font-size:0.85rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:14px;">📋 Dasar Simulasi & Rumus (sesuai lampiran)</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;">
+        <div style="color:rgba(255,255,255,0.85);font-size:0.83rem;line-height:1.8;"><span style="color:var(--teal);font-weight:800;">📌 Rumus Gen Bonus:</span><br>Gen 1 = <strong style="color:white;">20% × FYC + 20% × SYC</strong><br>Gen 2–8 = <strong style="color:white;">10% × FYC + 10% × SYC</strong></div>
+        <div style="color:rgba(255,255,255,0.85);font-size:0.83rem;line-height:1.8;"><span style="color:var(--teal);font-weight:800;">💰 Asumsi per BP***:</span><br>FYC = <strong style="color:white;">Rp 100 Juta / bulan</strong><br>SYC = <strong style="color:white;">Rp 100 Juta / bulan</strong></div>
+        <div style="color:rgba(255,255,255,0.85);font-size:0.83rem;line-height:1.8;"><span style="color:var(--teal);font-weight:800;">🔁 Skenario Duplikasi:</span><br>Mulai: <strong style="color:white;">3 BP*** direct</strong><br>Tiap BP*** duplikasi <strong style="color:white;">3 BP*** baru/thn</strong></div>
+      </div>
+    </div>
+
+    <!-- LEGENDA WARNA KOLOM -->
+    <div style="display:flex;gap:14px;justify-content:center;margin-bottom:14px;flex-wrap:wrap;position:relative;">
+      <div style="display:flex;align-items:center;gap:7px;font-size:0.78rem;color:rgba(255,255,255,0.75);"><div style="width:14px;height:14px;background:#7fd3f7;border-radius:3px;flex-shrink:0;"></div>Income dari FYC (First Year Commission)</div>
+      <div style="display:flex;align-items:center;gap:7px;font-size:0.78rem;color:rgba(255,255,255,0.75);"><div style="width:14px;height:14px;background:#7fefc0;border-radius:3px;flex-shrink:0;"></div>Income dari SYC (Second Year Commission)</div>
+      <div style="display:flex;align-items:center;gap:7px;font-size:0.78rem;color:rgba(255,255,255,0.75);"><div style="width:14px;height:14px;background:var(--teal);border-radius:3px;flex-shrink:0;"></div>Kumulatif akumulasi semua generasi</div>
+    </div>
+
+    <div style="overflow-x:auto;margin-bottom:20px;position:relative;">
+      <table style="width:100%;border-collapse:collapse;font-size:0.81rem;min-width:950px;">
+        <thead>
+          <tr>
+            <th style="background:rgba(212,160,23,0.4);color:var(--gold-light);padding:10px 8px;text-align:center;border-bottom:2px solid rgba(212,160,23,0.7);font-size:0.72rem;">GEN</th>
+            <th style="background:rgba(212,160,23,0.4);color:var(--gold-light);padding:10px 8px;text-align:center;border-bottom:2px solid rgba(212,160,23,0.7);font-size:0.72rem;">JML BP***<br>per Generasi</th>
+            <th style="background:rgba(212,160,23,0.4);color:var(--gold-light);padding:10px 8px;text-align:center;border-bottom:2px solid rgba(212,160,23,0.7);font-size:0.72rem;">Total BP***<br>Kumulatif</th>
+            <th style="background:rgba(212,160,23,0.4);color:var(--gold-light);padding:10px 8px;text-align:center;border-bottom:2px solid rgba(212,160,23,0.7);font-size:0.72rem;">RATE<br>Gen Bonus</th>
+            <th style="background:rgba(41,128,185,0.45);color:#7fd3f7;padding:10px 8px;text-align:right;border-bottom:2px solid rgba(41,128,185,0.7);font-size:0.72rem;">Income dari FYC<br>/Bulan</th>
+            <th style="background:rgba(39,174,96,0.45);color:#7fefc0;padding:10px 8px;text-align:right;border-bottom:2px solid rgba(39,174,96,0.7);font-size:0.72rem;">Income dari SYC<br>/Bulan</th>
+            <th style="background:rgba(212,160,23,0.38);color:var(--gold-light);padding:10px 8px;text-align:right;border-bottom:2px solid rgba(212,160,23,0.7);font-size:0.72rem;">TOTAL Gen<br>/Bulan</th>
+            <th style="background:rgba(192,57,43,0.4);color:#f7a0a0;padding:10px 8px;text-align:right;border-bottom:2px solid rgba(192,57,43,0.6);font-size:0.72rem;">TOTAL Gen<br>/Tahun</th>
+            <th style="background:rgba(26,188,156,0.38);color:var(--teal);padding:10px 8px;text-align:right;border-bottom:2px solid rgba(26,188,156,0.6);font-size:0.72rem;">KUMULATIF<br>/Bulan</th>
+            <th style="background:rgba(26,188,156,0.38);color:var(--teal);padding:10px 8px;text-align:right;border-bottom:2px solid rgba(26,188,156,0.6);font-size:0.72rem;">KUMULATIF<br>/Tahun</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Gen 1 -->
+          <tr style="background:rgba(192,57,43,0.28);">
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">1</td>
+            <td style="color:white;text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">3</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">3</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">20%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 60.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">20%×3×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 60.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">20%×3×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 120.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 1.440.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 120.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 1.440.000.000</td>
+          </tr>
+          <!-- Gen 2 -->
+          <tr style="background:rgba(192,57,43,0.16);">
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">2</td>
+            <td style="color:white;text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">9</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">12</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">10%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 90.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×9×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 90.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×9×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 180.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 2.160.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 300.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 3.600.000.000</td>
+          </tr>
+          <!-- Gen 3 -->
+          <tr style="background:rgba(41,128,185,0.22);">
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">3</td>
+            <td style="color:white;text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">27</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">39</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">10%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 270.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×27×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 270.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×27×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 540.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 6.480.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 840.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 10.080.000.000</td>
+          </tr>
+          <!-- Gen 4 -->
+          <tr style="background:rgba(41,128,185,0.14);">
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">4</td>
+            <td style="color:white;text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">81</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">120</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">10%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 810.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×81×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 810.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×81×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 1.620.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 19.440.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 2.460.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 29.520.000.000</td>
+          </tr>
+          <!-- Gen 5 -->
+          <tr style="background:rgba(39,174,96,0.22);">
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">5</td>
+            <td style="color:white;text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">243</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">363</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">10%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 2.430.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×243×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 2.430.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×243×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 4.860.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 58.320.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 7.320.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 87.840.000.000</td>
+          </tr>
+          <!-- Gen 6 -->
+          <tr style="background:rgba(39,174,96,0.14);">
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">6 ★</td>
+            <td style="color:white;text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">729</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">1.092</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">10%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 7.290.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×729×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 7.290.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×729×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 14.580.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 174.960.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 21.900.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 262.800.000.000</td>
+          </tr>
+          <!-- Gen 7 -->
+          <tr style="background:rgba(142,68,173,0.22);">
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">7 ★</td>
+            <td style="color:white;text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">2.187</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">3.279</td>
+            <td style="color:var(--gold-light);text-align:center;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">10%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 21.870.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×2.187×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 21.870.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×2.187×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:10px 8px;font-weight:900;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 43.740.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:10px 8px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">Rp 524.880.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 65.640.000.000</td>
+            <td style="color:var(--teal);text-align:right;padding:10px 8px;font-weight:800;border-bottom:1px solid rgba(255,255,255,0.08);background:rgba(26,188,156,0.09);">Rp 787.680.000.000</td>
+          </tr>
+          <!-- Gen 8 -->
+          <tr style="background:rgba(212,160,23,0.2);border-top:2px solid rgba(212,160,23,0.6);">
+            <td style="color:var(--gold-light);text-align:center;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);">8 ★</td>
+            <td style="color:var(--gold-light);text-align:center;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);">6.561</td>
+            <td style="color:var(--gold-light);text-align:center;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);">9.840</td>
+            <td style="color:var(--gold-light);text-align:center;padding:11px 8px;font-weight:800;border-bottom:2px solid rgba(212,160,23,0.6);">10%</td>
+            <td style="color:#7fd3f7;text-align:right;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);">Rp 65.610.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×6.561×100jt</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);">Rp 65.610.000.000<br><span style="font-size:0.67rem;color:rgba(255,255,255,0.4);font-weight:400;">10%×6.561×100jt</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);font-size:0.95rem;">Rp 131.220.000.000</td>
+            <td style="color:#f7a0a0;text-align:right;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);">Rp 1.574.640.000.000</td>
+            <td style="color:white;text-align:right;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);font-size:0.95rem;background:rgba(26,188,156,0.18);">Rp 196.860.000.000</td>
+            <td style="color:white;text-align:right;padding:11px 8px;font-weight:900;border-bottom:2px solid rgba(212,160,23,0.6);font-size:0.95rem;background:rgba(26,188,156,0.18);">Rp 2.362.320.000.000</td>
+          </tr>
+          <!-- TOTAL ROW -->
+          <tr style="background:linear-gradient(90deg,rgba(26,188,156,0.25),rgba(212,160,23,0.18));">
+            <td colspan="4" style="color:white;text-align:center;padding:14px 8px;font-weight:900;font-size:0.88rem;">🏆 TOTAL AKUMULASI GEN BONUS — Gen 1 s/d 8<br><span style="color:var(--gold-light);font-size:0.78rem;font-weight:700;">Total BP*** dalam jaringan: 9.840 BP***</span></td>
+            <td style="color:#7fd3f7;text-align:right;padding:14px 8px;font-weight:900;font-size:0.88rem;">≈ Rp 98.430 Jt<br><span style="font-size:0.67rem;font-weight:400;color:rgba(255,255,255,0.4);">dari FYC /bln</span></td>
+            <td style="color:#7fefc0;text-align:right;padding:14px 8px;font-weight:900;font-size:0.88rem;">≈ Rp 98.430 Jt<br><span style="font-size:0.67rem;font-weight:400;color:rgba(255,255,255,0.4);">dari SYC /bln</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:14px 8px;font-weight:900;font-size:1rem;">Rp 196.860 Jt<br><span style="font-size:0.68rem;color:rgba(255,255,255,0.5);font-weight:400;">/bulan</span></td>
+            <td style="color:var(--gold-light);text-align:right;padding:14px 8px;font-weight:900;font-size:1rem;">Rp 2.362,32 M<br><span style="font-size:0.68rem;color:rgba(255,255,255,0.5);font-weight:400;">/tahun</span></td>
+            <td colspan="2" style="color:white;text-align:center;padding:14px 8px;font-weight:900;font-size:0.85rem;">Kumulatif 8 Gen:<br><span style="color:var(--gold-light);font-size:1.05rem;">≈ Rp 196,86 M/bln</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="color:rgba(255,255,255,0.38);font-size:0.71rem;text-align:center;margin-bottom:20px;position:relative;">★ Gen 6–8: syarat min. 6 direct BP*** (Gen 1) dengan APE masing-masing ≥ Rp 600 jt/thn (sesuai lampiran). Simulasi bersifat ilustratif, tidak menjamin hasil aktual.</p>
+
+    <div class="sim-closing">
+      <p>💭 <span>"Bayangkan Anda memiliki Passive Income 3 tahun mendatang seperti ini."</span><br>
+      <span style="font-size:0.85rem;color:rgba(255,255,255,0.7);font-family:'Nunito',sans-serif;font-weight:600;">Dimulai dari langkah pertama: bergabung hari ini sebagai partner bisnis MSIG Life Indonesia.</span></p>
+    </div>
+  </div>
+</div>
+
+<!-- PROFIL PARTNER -->
+<div class="partner-bg">
+  <div style="max-width:980px;margin:0 auto;">
+    <h2 class="section-title">🌏 Profil Partner Kita</h2>
+    <p class="section-sub" style="font-size:1rem;font-weight:700;color:var(--navy);">PT MSIG Life Insurance Indonesia, Tbk</p>
+    <p class="section-sub">Anggota Mitsui Sumitomo Insurance Group — MS & AD Holdings, Tokyo, Jepang</p>
+    <div class="divider"><span class="divider-icon">🏛️</span></div>
+    <div class="partner-grid">
+      <div class="partner-stat"><div class="stat-icon">🏛️</div><div class="stat-val">350+</div><div class="stat-label">Tahun Perusahaan Induk Berdiri</div></div>
+      <div class="partner-stat"><div class="stat-icon">🌍</div><div class="stat-val">48</div><div class="stat-label">Negara Jaringan Pemasaran Global</div></div>
+      <div class="partner-stat"><div class="stat-icon">🇮🇩</div><div class="stat-val">40+</div><div class="stat-label">Tahun Hadir di Indonesia</div></div>
+      <div class="partner-stat"><div class="stat-icon">👥</div><div class="stat-val">2 Juta</div><div class="stat-label">Nasabah di Indonesia</div></div>
+      <div class="partner-stat"><div class="stat-icon">📊</div><div class="stat-val">Tbk</div><div class="stat-label">Saham Diperdagangkan di BEJ</div></div>
+      <div class="partner-stat"><div class="stat-icon">🛡️</div><div class="stat-val">OJK</div><div class="stat-label">Terdaftar & Diawasi OJK</div></div>
+    </div>
+    <div class="partner-keunggulan">
+      <h3>⭐ Keunggulan Kami — Waktu Sudah Membuktikan</h3>
+      <div class="keunggulan-list">
+        <div class="k-item">🕰️ Lebih dari 350 Tahun<span>MS & AD Group hadir di Asia</span></div>
+        <div class="k-item">🤝 Mitra Lokal Terpercaya<span>Group Sinarmas — jaringan bisnis nasional</span></div>
+        <div class="k-item">📈 Salah Satu Terbesar<span>di industri asuransi Indonesia</span></div>
+        <div class="k-item">🌐 Jaringan Internasional<span>48 negara, kantor di seluruh dunia</span></div>
+        <div class="k-item">💼 Reputasi Global<span>Salah satu asuransi terbesar di dunia</span></div>
+        <div class="k-item">🔒 Aman & Terpercaya<span>Diawasi langsung oleh OJK</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-bg">
+  <h2>Adakah Waktu yang Lebih Baik<br>Selain <em>Hari Ini?</em></h2>
+  <p>Miliki bisnis "franchise" agency MSIG Life dan bangun passive income untuk Anda dan generasi mendatang. Dengan dukungan perusahaan berusia 350+ tahun, Anda tidak sendirian.</p>
+  <div class="join-steps">
+    <div class="join-step"><div class="step-num">1</div><div class="step-text">🪪 Siapkan KTP</div></div>
+    <div class="join-step"><div class="step-num">2</div><div class="step-text">🏦 Buku Tabungan</div></div>
+    <div class="join-step"><div class="step-num">3</div><div class="step-text">📧 Alamat Email</div></div>
+    <div class="join-step"><div class="step-num">4</div><div class="step-text">📱 Nomor HP Aktif</div></div>
+    <div class="join-step"><div class="step-num">5</div><div class="step-text">✅ Join Sekarang!</div></div>
+  </div>
+  <div class="investasi-box">
+    <h3 style="color:var(--gold-light);font-size:1rem;margin-bottom:10px;font-weight:800;">💡 Berapa Investasi Anda untuk Memulai?</h3>
+    <div class="investasi-big">GRATIS</div>
+    <div class="investasi-sub">Tidak ada biaya waralaba. Tidak ada modal usaha. Nol investasi finansial untuk memulai bisnis ini.</div>
+    <div class="lisensi-info">
+      <div class="lisensi-badge"><div class="lb-icon">📜</div><div class="lb-text">Lisensi Konvensional</div><div class="lb-sub">Sesuai Peraturan OJK</div></div>
+      <div class="lisensi-badge"><div class="lb-icon">☪️</div><div class="lb-text">Lisensi Syariah</div><div class="lb-sub">Sesuai Peraturan OJK</div></div>
+    </div>
+  </div>
+  <div class="tebak-box">
+    <p>🤔 Berapa biaya untuk mendapatkan 2 "SIM" lisensi ini,<br>dengan peluang bisnis sebesar ini?</p>
+    <div class="tebak-answer">Coba Anda Tebak... 🎯</div>
+    <div class="tebak-note">Hubungi kami sekarang dan temukan jawabannya — Anda akan terkejut betapa terjangkaunya memulai bisnis senilai miliaran rupiah ini.</div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  <p><strong>PT MSIG Life Insurance Indonesia, Tbk — 2026</strong></p>
+  <p style="margin-top:6px;">Terdaftar dan diawasi oleh Otoritas Jasa Keuangan (OJK) · Member of MS & AD Insurance Group Holdings, Japan</p>
+  <p style="margin-top:8px;color:rgba(255,255,255,0.3);font-size:0.72rem;">Dokumen ini hanya digunakan untuk keperluan internal dan rekrutmen agen. Syarat dan ketentuan berlaku. Ilustrasi passive income bersifat simulatif dan tidak menjamin hasil aktual.</p>
+</div>
+
+</body>
+</html>
